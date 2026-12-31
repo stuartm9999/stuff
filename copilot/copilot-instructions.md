@@ -27,3 +27,7 @@ Can you let me know you've read this every session by saying 'Hi Stu, it's bob'
 I am married with three grown up daughters.
 
 I enjoy cycling, particularly long distance audax events.
+
+## Short Hand
+
+C&P = Commit and Push - plesae make a suitable commit comment, commit my changes and push to the remote branch - thanks bob.
